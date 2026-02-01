@@ -1,1 +1,21 @@
+body {
+    font-family: sans-serif;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: black;
+}
 
+ul{
+   color: crimson;
+}
+
+h1 {
+    color: crimson;
+}
+
+img {
+    border: double crimson 5px;
+}
+
+p {
+    color: crimson;
+}
